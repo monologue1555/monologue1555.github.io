@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Monologue — 做点有用的工具</title>
-  <meta name="description" content="Monologue 的个人主页：B站直播工具「直播小助手」作者。自动答谢、礼物截图、弹幕库和自动点赞，一个在本地运行的 Edge 扩展。" />
+  <meta name="description" content="Monologue 的个人主页：B站直播工具「直播小助手」作者，也做科研写作方向的 Codex 技能与自托管小工具。" />
   <meta name="theme-color" content="#F1F2EA" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:site_name" content="Monologue" />
   <meta property="og:title" content="Monologue — 做点有用的工具" />
-  <meta property="og:description" content="B站直播工具「直播小助手」作者。收到付费礼物自动答谢，礼物动画自动截图，常用弹幕按间隔轮换，全部在本机运行。" />
+  <meta property="og:description" content="B站直播工具「直播小助手」作者。也做科研写作方向的 Codex 技能 scientific-thinking，和一个给两个人用的 AI 中转站 ai-relay。" />
   <meta property="og:url" content="https://monologue1555.github.io/" />
   <meta property="og:image" content="https://monologue1555.github.io/assets/og-card-2.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -90,10 +90,48 @@
     <section class="section wrap" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
         <h2 id="projects-title">做过的项目</h2>
-        <p>一个真实直播间里长出来的工具。</p>
+        <p>一个帮研究，一个帮直播，还有一个给自己和朋友用。</p>
       </div>
 
-      <article class="project project--feature">
+      <div class="project-stack">
+        <article class="project project--research">
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill">研究工具</span>
+              <span class="pill">Codex 技能</span>
+            </div>
+            <h3>scientific-thinking</h3>
+            <p class="project__desc">把研究问题、失败诊断、方法设计和实验证据组织成一条贯穿论文的论证；也能按章节起草和修改。</p>
+            <ul class="ticks">
+              <li>先找出既有做法的假设，再说明它在目标场景里为什么失效</li>
+              <li>让方法、实验和结论逐条对上证据</li>
+              <li>按标题、摘要、引言、方法与实验逐节推进</li>
+            </ul>
+            <ul class="chips" aria-label="项目特点">
+              <li>实证研究</li>
+              <li>论文写作</li>
+              <li>证据对齐</li>
+            </ul>
+            <div class="project__links">
+              <span class="note-dark">私有项目 · 暂未开源</span>
+            </div>
+          </div>
+          <div class="research-paper" aria-hidden="true">
+            <span class="research-paper__back"></span>
+            <div class="research-paper__sheet">
+              <span class="research-paper__tab"></span>
+              <span class="research-paper__line research-paper__line--title"></span>
+              <span class="research-paper__line"></span>
+              <span class="research-paper__line"></span>
+              <span class="research-paper__line research-paper__line--short"></span>
+              <span class="research-paper__mark"></span>
+              <span class="research-paper__line"></span>
+              <span class="research-paper__line research-paper__line--short"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--feature">
         <div class="project__body">
           <div class="project__meta">
             <span class="pill pill--dark">代表作品</span>
@@ -115,8 +153,33 @@
         <div class="project__media">
           <img src="assets/live-assistant.png" alt="直播小助手扩展的设置界面截图" width="840" height="1200" loading="lazy" decoding="async" />
         </div>
-      </article>
+        </article>
 
+        <article class="project project--relay">
+          <div class="project__body">
+            <div class="project__meta">
+              <span class="pill">自托管</span>
+              <span class="pill">Shell</span>
+            </div>
+            <h3>ai-relay</h3>
+            <p class="project__desc">给两个人用的 AI 中转站：NextChat + sub2api + Caddy + <span class="nowrap">Cloudflare Tunnel</span>。</p>
+            <ul class="chips" aria-label="涉及技术">
+              <li>NextChat</li>
+              <li>sub2api</li>
+              <li>Caddy</li>
+              <li>Cloudflare Tunnel</li>
+            </ul>
+            <div class="project__links">
+              <a class="text-link" href="https://github.com/monologue1555/ai-relay" target="_blank" rel="noopener">查看 GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="relay-visual" aria-hidden="true">
+            <span class="relay-visual__node relay-visual__node--left">你</span>
+            <span class="relay-visual__arrow">⇄</span>
+            <span class="relay-visual__node relay-visual__node--right">朋友</span>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="section wrap" id="skills" aria-labelledby="skills-title">
@@ -157,7 +220,7 @@
       <div class="about__text">
         <h2 id="about-title">关于我</h2>
         <p class="about__statement">工具应该少打扰人，多替人做事。</p>
-        <p>我是 Monologue。做过「直播小助手」——一个帮 B 站主播自动答谢、礼物截图、轮换弹幕的 Edge 扩展。</p>
+        <p>我是 Monologue。做过「直播小助手」——一个帮 B 站主播自动答谢、礼物截图、轮换弹幕的 Edge 扩展。也做科研写作方向的 Codex 技能 scientific-thinking，以及一个给两个人用的 AI 中转站 ai-relay。</p>
         <p>我喜欢从真实场景出发：先看哪里重复、哪里容易出错，再把它做成顺手的小工具。</p>
       </div>
 
