@@ -919,7 +919,8 @@ a {
 }
 
 .project--research,
-.project--relay {
+.project--relay,
+.project--aegis {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr);
   gap: clamp(24px, 4vw, 48px);
@@ -937,13 +938,19 @@ a {
   background: var(--butter);
 }
 
+.project--aegis {
+  background: var(--mint);
+}
+
 .project--research .project__body,
-.project--relay .project__body {
+.project--relay .project__body,
+.project--aegis .project__body {
   padding: 0;
 }
 
 .project--research .project__desc,
-.project--relay .project__desc {
+.project--relay .project__desc,
+.project--aegis .project__desc {
   color: rgba(23, 26, 33, 0.78);
 }
 
@@ -952,7 +959,8 @@ a {
   overflow-wrap: anywhere;
 }
 
-.project--relay h3 {
+.project--relay h3,
+.project--aegis h3 {
   overflow-wrap: anywhere;
 }
 
@@ -1085,6 +1093,126 @@ a {
   font-weight: 700;
   line-height: 1;
   transform: rotate(-2deg);
+}
+
+.aegis-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  justify-self: stretch;
+  min-height: 200px;
+  padding: 30px 26px;
+  border: 2px solid var(--ink);
+  border-radius: 24px;
+  background: rgba(251, 250, 244, 0.55);
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: rotate(1deg);
+}
+
+.aegis-visual__screen {
+  width: 100%;
+  max-width: 270px;
+  padding: 14px 16px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: var(--paper-2);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.aegis-visual__chrome {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.aegis-visual__chrome i {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--pink);
+}
+
+.aegis-visual__chrome i:nth-child(2) {
+  background: var(--butter);
+}
+
+.aegis-visual__chrome i:nth-child(3) {
+  background: var(--mint);
+}
+
+.aegis-visual__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 92px;
+}
+
+.aegis-visual__bars span {
+  flex: 1;
+  height: var(--h, 50%);
+  border: 1.5px solid var(--ink);
+  border-radius: 4px 4px 3px 3px;
+  background: var(--mint);
+}
+
+.aegis-visual__bars span:nth-child(1) {
+  --h: 38%;
+}
+
+.aegis-visual__bars span:nth-child(2) {
+  --h: 62%;
+}
+
+.aegis-visual__bars span:nth-child(3) {
+  --h: 46%;
+}
+
+.aegis-visual__bars span:nth-child(4) {
+  --h: 74%;
+}
+
+.aegis-visual__bars span:nth-child(5) {
+  --h: 55%;
+}
+
+.aegis-visual__bars span:nth-child(6) {
+  --h: 88%;
+  background: var(--pink);
+}
+
+.aegis-visual__bars span:nth-child(7) {
+  --h: 66%;
+}
+
+.aegis-visual__bars span:nth-child(8) {
+  --h: 42%;
+}
+
+.aegis-visual__badge {
+  position: absolute;
+  top: -13px;
+  right: 16px;
+  padding: 0.28em 0.7em;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--pink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  transform: rotate(4deg);
+}
+
+.aegis-visual__badge::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  background: var(--ink);
+  vertical-align: 0.1em;
 }
 
 /* Skills */
@@ -1624,12 +1752,14 @@ a {
 
 @media (max-width: 1020px) {
   .project--research,
-  .project--relay {
+  .project--relay,
+  .project--aegis {
     grid-template-columns: 1fr;
   }
 
   .research-paper,
-  .relay-visual {
+  .relay-visual,
+  .aegis-visual {
     width: min(100%, 300px);
     justify-self: center;
   }
@@ -1637,7 +1767,8 @@ a {
 
 @media (max-width: 760px) {
   .project--research,
-  .project--relay {
+  .project--relay,
+  .project--aegis {
     padding: 28px 24px;
   }
 
@@ -1649,11 +1780,17 @@ a {
     width: 100%;
     min-height: 160px;
   }
+
+  .aegis-visual {
+    width: 100%;
+    min-height: 170px;
+  }
 }
 
 @media (max-width: 520px) {
   .project--research,
-  .project--relay {
+  .project--relay,
+  .project--aegis {
     padding: 26px 22px;
     box-shadow: 6px 6px 0 var(--ink);
   }
@@ -1664,6 +1801,15 @@ a {
 
   .relay-visual {
     min-height: 150px;
+  }
+
+  .aegis-visual {
+    min-height: 160px;
+    padding: 26px 20px;
+  }
+
+  .aegis-visual__bars {
+    height: 78px;
   }
 
   .relay-visual__node {
@@ -1681,6 +1827,14 @@ a {
   .relay-visual {
     gap: 8px;
     padding: 18px;
+  }
+
+  .aegis-visual {
+    padding: 22px 16px;
+  }
+
+  .aegis-visual__bars {
+    gap: 4px;
   }
 
   .relay-visual__node {

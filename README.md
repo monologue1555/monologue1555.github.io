@@ -7,7 +7,7 @@ Monologue 的个人主页。纯静态页面，托管在 GitHub Pages。
 ## 页面内容
 
 - 首页：个人介绍、名片、常用技术
-- 项目：scientific-thinking（私有）、直播小助手、ai-relay
+- 项目：scientific-thinking（私有）、直播小助手、BiLiveAegis（私有）、ai-relay
 - 工具箱：浏览器扩展相关技术与实现细节
 - 关于：个人简介与小档案
 
